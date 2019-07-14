@@ -1,3 +1,5 @@
+> **NOTE:** A single invocation of `reflector` is meant to create the entire reflection database for your code base. To do this, reflector will create additional [[artifact files|Artifacts]]. Below is a simple example of what it will do when given a single file.
+
 Running
 
 `Reflector.exe Component.h`
@@ -196,5 +198,3 @@ namespace Ass
 	};
 }
 ```
-
-A single invocation of reflector is meant to create the entire reflection database for your code base. To do this, reflector will create additional [[artifact files|Artifacts]].
