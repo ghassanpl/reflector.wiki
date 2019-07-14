@@ -1,5 +1,6 @@
 * [[Example]]
 * [[Usage]]
+* [[Artifacts]]
 * [[Properties]]
 * [[Customizing]]
 * [[TODO]]
