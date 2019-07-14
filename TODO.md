@@ -5,3 +5,4 @@
 * Better customization
 * Reading prefix options from command line
 * Reading file names from command line
+* Reading file extensions from command line
