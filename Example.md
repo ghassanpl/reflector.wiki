@@ -1,4 +1,4 @@
-> **NOTE:** A single invocation of `reflector` is meant to create the entire reflection database for your code base. To do this, reflector will create additional [[artifact files|Artifacts]]. Below is a simple example of what it will do when given a single file.
+> **NOTE:** A single invocation of `reflector` is meant to create the entire reflection database for your code base (see [[Usage]]). To do this, reflector will create additional [[artifact files|Artifacts]]. Below is a simple example of what it will do when given a single file.
 
 Running
 
