@@ -66,7 +66,7 @@ namespace SomeNamespace /// Namespaces are ignored right now
 and generate the corresponding `Component.mirror.h` file so that the macro expansion will turn the above file into this:
 
 ```c++
-namespace Ass
+namespace SomeNamespace
 {
 	class Component : public Reflector::Reflectable
 	{
