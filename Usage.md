@@ -1,3 +1,9 @@
+### Code requirements
+* Prefixes
+* Trailing return types
+* `RBody()`
+* Enum values
+* Base class and constructors
 ### Command line options
 TODO
 ### Working directory
@@ -6,11 +12,6 @@ TODO
 TODO
 ### Prefixes and customization
 TODO
-### Code requirements
-* Trailing return types
-* `RBody()`
-* Enum values
-* Base class and constructors
 ### Created files and injected methods
 ### Using as a library
 See [[Roadmap]].
