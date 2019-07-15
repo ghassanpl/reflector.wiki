@@ -7,6 +7,7 @@
 
 ### `Setter (bool)`
 ### `Getter (bool)`
+### `OnChange (string)`
 ### `Editor (bool)` / `Edit (bool)` 
 ### `Private (bool)`
 Implies Getter = false, Setter = false, Editor = false
@@ -14,6 +15,7 @@ Implies Getter = false, Setter = false, Editor = false
 Implies Editor = false, Setter = false
 ### `ChildVector<T>`
 See [[artificial methods|Artificial Methods]]
+### `Flags (string)` / `FlagGetters (string)`
 
 ## Method attributes
 
