@@ -12,7 +12,7 @@ TODO
 #### `<type> Get<name>() const`
 #### `Set<name>(<type> const&)`
 
-If the field has a `Flags` or `FlagGetters` attribute (see [[here|Attributes#flags-string--flaggetters-string]], the following methods will also be created, one per each enumerator in the enum:
+If the field has a `Flags` or `FlagGetters` attribute (see [[here|Attributes#flags-string--flaggetters-string]]), the following methods will also be created, one per each enumerator in the enum:
 
 #### `bool Is<enumerator>() const`
 #### `void Set<enumerator>()`
