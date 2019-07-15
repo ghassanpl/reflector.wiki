@@ -7,7 +7,7 @@
     1. There are [command line options](#commandlineoptions) you might want to check out.
 1. Your codebase can now use the injected reflection data, and external tools can ingest the reflection [[artifacts|Artifacts]] created.
 
-### Code requirements
+### Annotations and code requirements
 * Prefixes
 * Unique method names
 * `RBody()`
