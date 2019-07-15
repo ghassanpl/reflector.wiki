@@ -25,15 +25,14 @@ namespace SomeNamespace /// Namespaces are ignored right now
 		RField({"ReadOnly": true, "Required": true, "Setter": false})
 		std::string Name;
 
-		/// Methods are declared like this. They have to have trailing return types at the moment. This will change in the future, at least
-		/// for simple types.
+		/// Methods are declared like this. 
 		RMethod()
-		auto SetName(std::string_view name) -> void;
+		void SetName(std::string_view name);
 
 		/// Methods can be virtual, and can have inline bodies. Right now there is support for generating "binding" methods (for scripting languages
 		/// like Lua, etc.) - static functions with a common signature that call the reflected method.
 		RMethod()
-		virtual auto OnLoadRequested() -> void
+		virtual void OnLoadRequested()
 		{
 			LoadResources();
 		}
@@ -138,9 +137,9 @@ namespace SomeNamespace
 	
 		std::string Name;
 	
-		auto SetName(std::string_view name) -> void;
+		void SetName(std::string_view name);
 	
-		virtual auto OnLoadRequested() -> void
+		virtual void OnLoadRequested()
 		{
 			LoadResources();
 		}
