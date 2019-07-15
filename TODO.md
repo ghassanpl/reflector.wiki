@@ -1,4 +1,5 @@
 * Structs that actually work
+* Better namespace support
 * Better error reporting
 * Better format for properties (Wilson?)
 * Some field [[artificial methods| Artificial Methods]] are currently not generated
