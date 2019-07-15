@@ -1,5 +1,6 @@
 In no particular order:
 
+* Multithreading
 * Library form
 * Split into three parts: the parser, the builder, and the CLI tool
   * The parser will parse headers and output a JSON file (or, in library form, C++ structures)
