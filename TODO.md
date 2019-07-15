@@ -2,6 +2,8 @@
 * Better namespace support
 * Better error reporting
 * Make `ReflectionData` classes use gsl::span or just pointers+sizes for arrays
+* Saving the hash of Options with TIMESTAMP
+* Saving timestamp in Reflector.h
 * Better format for attributes (Wilson?)
 * Maybe use a single visitor for Fields and Properties? (differentiate properties with a null member pointer, and a compile time flag, add getter and setter pointer to visitor for fields)
 * Artificial methods for vector/list/map-like types, with the ability to make them readonly
