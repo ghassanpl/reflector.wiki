@@ -1,9 +1,9 @@
-## Class properties
+## Class attributes
 
 ### `Abstract`
 ### `Singleton`
 
-## Field properties
+## Field attributes
 
 ### `Setter`
 ### `Getter`
