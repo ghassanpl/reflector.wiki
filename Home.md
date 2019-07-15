@@ -1,7 +1,7 @@
 * [[Example]]
 * [[Usage]]
 * [[Artifacts]]
-* [[Properties]]
+* [[Attributes]]
 * [[Customizing]]
 * [[TODO]]
 * [[Roadmap]]
