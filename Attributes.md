@@ -1,16 +1,21 @@
 ## Class attributes
 
-### `Abstract`
-### `Singleton`
+### `Abstract (bool)`
+### `Singleton (bool)`
 
 ## Field attributes
 
-### `Setter`
-### `Getter`
-### `Editor` / `Edit`
-### `Private`
+### `Setter (bool)`
+### `Getter (bool)`
+### `Editor (bool)` / `Edit (bool)` 
+### `Private (bool)`
 Implies Getter = false, Setter = false, Editor = false
-### `ParentPointer`
+### `ParentPointer (bool)`
 Implies Editor = false, Setter = false
 ### `ChildVector<T>`
 See [[artificial methods|Artificial Methods]]
+
+## Method attributes
+
+### `SetterFor (string)`
+### `GetterFor (string)`
