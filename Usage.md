@@ -1,6 +1,5 @@
 ### Code requirements
 * Prefixes
-* Trailing return types
 * `RBody()`
 * Enum values
 * Base class and constructors
