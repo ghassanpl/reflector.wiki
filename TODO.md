@@ -1,6 +1,7 @@
 * Structs that actually work
 * Better namespace support
 * Better error reporting
+* Make `ReflectionData` classes use const char* for strings, and gsl::span or just pointers+sizes for arrays
 * Better format for properties (Wilson?)
 * Some field [[artificial methods| Artificial Methods]] are currently not generated
 * Better customization
