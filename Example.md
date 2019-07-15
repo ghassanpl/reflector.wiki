@@ -19,9 +19,9 @@ namespace SomeNamespace /// Namespaces are ignored right now
 		/// Classes need to have this macro at the beginning. It automatically sets the following members to `public:`.
 		RBody()
 
-		/// Fields are declared like this. All reflected entities can have properties. These can be queried at runtime. Compile-time property queries
-		/// would also be possible, but are not available right now. Properties are stored as JSON strings, and, if nlohmann/json is included, as nlohmann::json values.
-		/// Some properties modify the behavior of the Reflector, e.g. generate getters/setters.
+		/// Fields are declared like this. All reflected entities can have attributes. These can be queried at runtime. Compile-time attribute queries
+		/// would also be possible, but are not available right now. Attributes are stored as JSON strings, and, if nlohmann/json is included, as nlohmann::json values.
+		/// Some attributes modify the behavior of the Reflector, e.g. generate getters/setters.
 		RField({"ReadOnly": true, "Required": true, "Setter": false})
 		std::string Name;
 
@@ -80,19 +80,19 @@ namespace SomeNamespace
 			static const ::Reflector::ClassReflectionData _data = { 
 				.Name = "Component", 
 				.ParentClassName = "Reflectable", 
-				.Properties = R"_REFLECT_({"Category":"Components","Icon":"ICON_FA_CUBE"})_REFLECT_", 
+				.Attributes = R"_REFLECT_({"Category":"Components","Icon":"ICON_FA_CUBE"})_REFLECT_", 
 				.Constructor = +[](const ::Reflector::ClassReflectionData& klass){ return (void*)new self_type{klass}; }, 
 				.Fields = { 
 					::Reflector::FieldReflectionData { 
 						.Name = "Name", 
 						.FieldType = "std::string", 
-						.Properties = R"_REFLECT_({"ReadOnly":true,"Required":true,"Setter":false})_REFLECT_", 
+						.Attributes = R"_REFLECT_({"ReadOnly":true,"Required":true,"Setter":false})_REFLECT_", 
 						.FieldTypeIndex = typeid(std::string) 
 					}, 
 					::Reflector::FieldReflectionData { 
 						.Name = "mParentObject", 
 						.FieldType = "class Object*", 
-						.Properties = R"_REFLECT_({"ParentPointer":true})_REFLECT_", 
+						.Attributes = R"_REFLECT_({"ParentPointer":true})_REFLECT_", 
 						.FieldTypeIndex = typeid(class Object*) 
 					}, 
 				}, 
