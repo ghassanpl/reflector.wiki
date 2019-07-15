@@ -1,5 +1,6 @@
 ### Code requirements
 * Prefixes
+* Unique method names
 * `RBody()`
 * Enum values
 * Base class and constructors
