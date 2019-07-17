@@ -21,3 +21,7 @@ See [[artificial methods|Artificial Methods]]
 
 ### `SetterFor (string)`
 ### `GetterFor (string)`
+### `UniqueName (string)`
+This does two things:
+1. Enforces that it is the only method in this class with such a name.
+1. The method will be exposed to scripts under this name.
