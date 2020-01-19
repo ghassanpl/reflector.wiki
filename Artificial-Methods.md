@@ -26,4 +26,5 @@ TODO
 #### `inline`[`EnumReflectionData`](/ghassanpl/reflector/wiki/Reflection-Data#enumreflectiondata)`const& StaticGetReflectionData(<enum type>)`
 #### `inline std::string_view GetEnumName(<enum type>);`
 #### `inline std::string_view GetEnumeratorName(<enum type> v);`
+#### `inline constexpr <enum type> GetEnumeratorFromName(<enum type>, std::string_view name);`
 #### `inline std::ostream& operator<<(std::ostream& strm, <enum type> v);`
