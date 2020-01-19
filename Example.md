@@ -1,3 +1,5 @@
+> **NOTE:** This example is a tiny bit out of date. More data for fields and classes is now available at compile-time. See `ReflectorClasses.h` for more details.
+
 > **NOTE:** A single invocation of `reflector` is meant to create/update the entire reflection database for your code base (see [[Usage]]). To do this, reflector will create additional [[artifact files|Artifacts]]. Below is a simple example of what it will do when given a single file.
 
 Running
