@@ -11,6 +11,12 @@ TODO
 TODO
 ### `Getter (bool)`
 TODO
+### `Save (bool)`
+TODO
+### `Load (bool)`
+TODO
+### `Serialize (bool)`
+TODO
 ### `OnChange (string)`
 TODO
 ### `Editor (bool)` / `Edit (bool)` 
