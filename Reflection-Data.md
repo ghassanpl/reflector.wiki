@@ -15,6 +15,29 @@ struct ClassReflectionData {
 
 TODO
 
+
+#### `CompileTimeFieldData`
+
+```c++
+struct CompileTimeFieldData
+{
+	using type;
+	using parent_type;
+	static constexpr uint64_t flags;
+	static constexpr const char* name;
+	static constexpr PTR_TYPE pointer;
+
+	static auto Getter(parent_type const* obj) -> type const&;
+	template <typename VALUE>
+	static auto GenericSetter(parent_type* obj, VALUE&& value) -> void;
+	static auto CopySetter(parent_type* obj, type const& value) -> void;
+	static auto MoveSetter(parent_type* obj, type&& value) -> void;
+
+	static auto VoidGetter(void const* obj) -> void const*;
+	static auto VoidSetter(void* obj, void const* value) -> void;
+};
+```
+
 #### `FieldReflectionData`
 
 ```c++
@@ -30,6 +53,16 @@ struct FieldReflectionData {
 ```
 
 TODO
+
+#### `CompileTimeMethodData`
+
+```c++
+struct CompileTimeMethodData
+{
+	static constexpr uint64_t flags;
+	static constexpr const char* name;
+};
+```
 
 #### `MethodReflectionData`
 
