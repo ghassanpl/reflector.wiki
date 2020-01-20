@@ -1,4 +1,6 @@
 * Reading options from json file instead of command line (the only thing read from the command line should be the options filename)
+* Better dependency model
+* Storing file timestamps in sqlite database instead of in mirror file
 * Structs that actually work
 * Better namespace support
 * Better error reporting
