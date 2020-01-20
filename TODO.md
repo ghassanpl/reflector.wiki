@@ -13,3 +13,4 @@
 * Reading file extensions from command line
 * Base types for Enums
 * Non-integer enumerators for Enums
+* Move to std/fmt::format for cleaner output code
