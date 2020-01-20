@@ -1,3 +1,5 @@
+* Reading options from json file instead of command line (the only thing read from the command line should be the options filename)
+
 * Structs that actually work
 * Better namespace support
 * Better error reporting
