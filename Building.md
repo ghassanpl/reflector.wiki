@@ -12,4 +12,5 @@ If you don't bootstrap the executable, it will return an error when trying to ru
 
 To run the bootstrapping process from the beginning, delete the generated `Options.h.mirror` file in the solution directory and rebuild. You can also delete the generated `Reflection` directory if you want it 100% clean.
 
-# TODO OTHER
+# Dependencies
+## TODO
