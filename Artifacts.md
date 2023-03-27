@@ -6,5 +6,11 @@ TODO
 TODO
 ### `Reflector.h`
 TODO
-### `ReflectDatabase.json`
+### `ReflectorClasses.h`
+TODO
+### `ReflectorUtils.h`
+TODO
+### `Database.reflect.cpp`
+TODO
+### `ReflectDatabase.json` (optional)
 TODO
