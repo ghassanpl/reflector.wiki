@@ -1,7 +1,1 @@
-* [[Example]]
-* [[Usage]]
-* [[Artifacts]]
-* [[Attributes]]
-* [[Customizing]]
-* [[TODO]]
-* [[Roadmap]]
+# The wiki was out of date so I removed almost everything. Working on a better one.
