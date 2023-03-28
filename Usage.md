@@ -1,7 +1,7 @@
 ### Quick start
 
 1. [Annotate](#annotations-and-code-requirements) the entities in your code.
-1. In each file with annotations, add `#include "<filename>.mirror.h"`, where `<filename>` is the filename without the extensions (so `#include "Component.mirror.h"` in `Component.h`).
+1. In each file with annotations, add `#include "<filename>.mirror"`, where `<filename>` is the filename (so `#include "Component.h.mirror"` in `Component.h`).
 1. Run `Reflector.exe reflection.json` where `reflection.json` is a file that contains all the options
     1. Preferably, add the above call as a pre-step of your build system.
     1. The options in the `reflection.json` file will be documented soon.
