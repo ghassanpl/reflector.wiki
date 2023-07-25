@@ -13,8 +13,12 @@
 * `RBody()`
 * Enum values
 * Base class and constructors
+
 ### Options
 TODO
+
+For now, see Options.h for the description of all the options. Options marked TODO: are in progress/not working yet.
+
 ### Timestamps and rebuilding
 TODO
 ### Prefixes and customization
