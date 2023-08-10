@@ -1,3 +1,5 @@
+This is a list and description of files generated after a successful run of the reflector tool. All these files, except `.mirror` files, are generated in the target artifact directory (see [[Options]]).
+
 ## Always Generated
 
 ### `*.mirror`
@@ -31,9 +33,9 @@ ReflectClass(Node, HOE::Node)
 ReflectClass(Object, HOE::Object)
 ```
 
-The first argument to ReflectClass is the local name of the type, while the second is a fully-qualified-name (i.e. `with::namespaces::prefixed`)
+The first argument to `ReflectClass/ReflectEnum` is the local name of the type, while the second is a fully-qualified-name (i.e. `with::namespaces::prefixed`)
 
-This can be used to, for example, forward-declare all reflected types.
+`#define`-ing your own `ReflectClass` macros and including this file will allow you to, for example, forward-declare all reflected types, or walk through each reflected type at compile-time.
 
 ### `Includes.reflect.h`
 This file contains `#include "..."` directives for each annotated file. Including this file ensures that the declarations of all annotated entities are available.
@@ -58,4 +60,4 @@ This file will be created if you request [[Garbage Collection]] functionality. I
 
 If you request documentation generation, a directory with `.html` files will be generated. Right now, the `Types.html` file will contain a list of all the reflected types, linking to subpages documenting each entity.
 
-> Ideally, identical documentation could also be generated based on the contents of `ReflectDatabase.json`, but parity is not guaranteed at this point.
+> **NOTE**: Ideally, identical documentation could also be generated based on the contents of `ReflectDatabase.json`, but parity is not guaranteed at this point.
