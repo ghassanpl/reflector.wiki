@@ -1,5 +1,13 @@
 In no particular order:
 
+* Storing file timestamps in sqlite database instead of in mirror file
+* Artificial methods for vector/list/map-like types, with the ability to make them readonly
+* Better customization
+* Option overrides as a command-line argument
+* Support for base types for Enums
+* Support for Non-integer enumerators for Enums
+* Custom in-project attributes
+* Extensibility via scripting or plugins
 * Library form
 * Split into three parts: the parser, the builder, and the CLI tool
   * The parser will parse headers and output a JSON file (or, in library form, C++ structures)
