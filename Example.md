@@ -1,3 +1,5 @@
+<!--
+
 # This example was very outdated, removed it for now. Have some test code instead.
 
 ```c++
@@ -13,6 +15,8 @@ namespace inns
 	class ClassType : public Reflector::Reflectable
 	{
 		RBody();
+
+		/// The following members are public:
 
 		RField(Setter = false);
 		int Test = 0;
@@ -85,3 +89,5 @@ enum class AnEnum
 	Blo4
 };
 ```
+
+-->

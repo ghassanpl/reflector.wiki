@@ -12,7 +12,7 @@ This file contains the definitions of most of the reflection-related functions a
 
 ### `ReflectorClasses.h`
 
-Contains declarations of all types that contain information about reflected entities. Include it in files in which you'd want to access the reflection information.
+Contains declarations of all types that contain information about reflected entities. It will automatically be included in any file that includes a `.mirror` file, but you can include it yourself without including any reflected headers.
 
 I would love to say that the types declared in this file are self-explanatory, but I'd be lying. A proper documentation of every type in there is forthcoming.
 
@@ -46,6 +46,8 @@ This file contains `#include "..."` directives for each annotated file. Includin
 
 A primary mirror include file. It contains any defines needed by artifacts, usually specifying options set (e.g. `REFLECTOR_USES_JSON` if you requested JSON support); this file is included by every mirror file, so you don't need to include it yourself.
 
+#### TODO: Explain the macros defined by this header
+
 ## Conditionally Generated
 
 ### `ReflectDatabase.json`
@@ -54,10 +56,12 @@ If you enable generation of this file, it will contain all the reflection inform
 
 ### `ReflectorGC.h`
 
-This file will be created if you request [[Garbage Collection]] functionality. It contains the `Reflector::Heap` class that represents the global garbage-collected heap and allows for creation and collection of GC-enabled classes. It needs to be included anywhere you want to to access that functionality. Spefically, it does NOT need to included in most annotated files, unless you are extending the GC system somehow.
+This file will be created if you request [[Garbage Collection]] functionality. It contains the `Reflector::Heap` singleton class that represents the global garbage-collected heap and allows for creation and collection of GC-enabled classes. 
+
+It will be included with any `.mirror` files if GC is enabled. You can also include it yourself if you want access to the `Heap` singleton without including any reflected headers.
 
 ### Documentation Files
 
-If you request documentation generation, a directory with `.html` files will be generated. Right now, the `Types.html` file will contain a list of all the reflected types, linking to subpages documenting each entity.
+If you request [[documentation generation|Documentation Geneneration]], a directory with `.html` files will be generated. Right now, the `Types.html` file will contain a list of all the reflected types, linking to subpages documenting each entity.
 
 > **NOTE**: Ideally, identical documentation could also be generated based on the contents of `ReflectDatabase.json`, but parity is not guaranteed at this point.

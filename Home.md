@@ -6,8 +6,4 @@
 
 # Limitations
 
-## Default function parameters
-## Namespaces
-## Complex types
-## Class base types
-## No template reflection
+See [[Limitations]] for a comprehensive list.
