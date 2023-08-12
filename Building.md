@@ -6,7 +6,7 @@ Since the codebase reflects itself to build useful metadata (documented options 
 2. Run the resultant `Reflector.exe` file in its directory
 3. Rebuild the solution again
 
-If you get errors during compilation, make sure you're REBUILDING the solution (as in, clean and build).
+If you get errors during compilation, make sure you're REBUILDING the solution (as in, clean and build), and remove all files named `Options.h.mirror` from the reflector project directory.
 
 If you don't bootstrap the executable, it will return an error when trying to run it on other projects.
 

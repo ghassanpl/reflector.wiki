@@ -43,7 +43,7 @@ struct ThisClassWillNot
 
 As it states above, only the annotated entities will be reflected. The properties of those entities will be deduced from their declaration. For example, the names of all entities, the types of fields, the parameter names and types of methods, etc.
 
-> **NOTE**: You should only annotate header files, as any annotated files may be included in multiple places (at least in the `Database.reflect.cpp` file).
+> ⚠️ You should only annotate header files, as any annotated files may be included in multiple places (at least in the `Database.reflect.cpp` file).
 
 For each file annotated, a `.mirror` file will be created. This file will contain definitions for the macros used in the source file, so that the `RClass()/RBody()` annotations work correctly. It has to be included in the source file, preferably after all other include files.
 
@@ -82,9 +82,9 @@ If an error occurs, the program will terminate and output a message, usually poi
 
 All reflection options for your project must be kept in a JSON file, preferably in your project directory. By convention it's named `reflection.json`, but it can be anything as long as the program can access it.
 
-> **NOTE**: All relative paths in this file, unless specified otherwise, are **relative to the directory with the options file**.
+> ⚠️ All relative paths in this file, unless specified otherwise, are **relative to the directory with the options file**.
 
-The basic options you should put in the options file are:
+The basic options you can put in the options file are:
 
 * `"Files": [...]` or `"Files": "..."` - the only **required** option. Specifies a filename/directory, or an array of filenames/directories, to scan for reflectable entities
 * `"ExtensionsToScan": ["*.h", "*.hpp"]` - a list of extensins to scan for annotations
@@ -103,7 +103,7 @@ The basic options you should put in the options file are:
 	* `"HeaderPath": "<nlohmann/json.hpp>"` - The header path to include in order for JSON attribute data to work
 	* `"Type": "::nlohmann::json"` - The type that stores the JSON attribute data
 	* `"ParseFunction": "::nlohmann::json::parse"` - The function that takes the stringified attribute data and turns into the JSON type
-    > Note that you can change `HeaderPath`, `Type`, and `ParseFunction` to whatever you like, but the generated code will expect and use `nlohmann::json` types; this is so you can have different ways to intermediate ways to include the header and parse JSON values
+    > ⚠️ Note that while you can change `HeaderPath`, `Type`, and `ParseFunction` to whatever you like, the generated code will expect and use `nlohmann::json` types; this is so you can have different ways to intermediate ways to include the header and parse JSON values
 
 
 

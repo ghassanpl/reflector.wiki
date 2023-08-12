@@ -4,7 +4,7 @@ The syntax for this annotation is:
 
 ```c++
 /// optional documentation comments, multiple lines supported
-<prefix><entitytype>([optional, parameters]);
+<prefix><entitytype>([optional, attributes]);
 <declaration>
 ```
 
@@ -16,29 +16,69 @@ RClass(DisplayName = "CoolClass");
 class cool_class {
 ```
 
-> **NOTE**: The `;` after the annotation is optional, but helps with auto-formatting code.
+> &#8505;&#65039; The `;` after the annotation is optional, but helps with auto-formatting code.
 
 A few rules apply to all annotations, unless specified otherwise:
-* The annotation must be immediately followed, in the next line, by the declaration header of the entity
-* Doc-comment lines (i.e. starting with `///`) **immediately preceding** the annotation will be treated as if they comment the entity, and will be included in its documentation
+* The annotation must be immediately followed, in the next line, by the declaration header of the entity, so you can't do:
+    ```c++
+    ❌	RClass();
+	❌	
+    ❌	struct ThisWillTriggerAnError {
+    ```
+* Doc-comment lines (i.e. starting with `///`) preceding the annotation, with no empty lines between, will be treated as if they comment the entity, and will be included in its documentation:
+    ```c++
+    /// Doc comment for the following class
+    RClass();
+	struct ble
+	{
+		/// Some comment not related to the field below
+	
+		RField();
+		int ThisFieldWillNotHaveDocCommentsDueToBlankLineBeforeIt;
+
+		/// But this field will have this comment attached
+		RField();
+		int Hello;
+	};
+    ```
 * In most cases, the only thing on the line following an annotation can be the declaration of a single entity, without the method/class/enum body, so the following is invalid:
     ```c++
-    RClass();
-    struct blah { int field; };
+    ❌	RClass();
+    ❌	struct blah { int field; };
     ```
 * Any code on the same line following an annotation will be ignored by the parser
     ```c++
-    RField(); int Field = 5; /// `Field` will not be reflected
+    ❌	RField(); int Field = 5; /// `Field` will not be reflected
     ```
 
-### Important
+## Important Limitations
 
 As C++ is practically unparsable, the parser that parses your code was written specifically for this tool, and therefore has many [[limitations|Limitations]].
 
 Specifically, looking for annotations and analyzing entities is done primarily in a **line-by-line** fashion, so if you have any issues with annotations not working properly, make sure you **do not put more than one entity** (type declaration, variable, method, enumerator) **on a single line**.
 
+This goes the same for access specifiers (`public:`, etc.). Put them on their own lines or bad things will happen.
+
+```c++
+❌	decl; public: blah; /// DO NOT DO THIS
+```
+
 This also means that parts of the code disabled with `/* */` comments or `#if/#endif` blocks will not be treated as disabled, **and will still be scanned for annotations!**
 If you want to disable annotations, use `//` comments.
+
+```c++
+❌	RClass();
+❌	struct SomeClass {
+❌		/*
+❌		RField();
+❌		int ThisFieldWillStillBeReflected = ohno;
+❌		*/
+❌		#if 0
+❌		RMethod();
+❌		void AndSoWillThisMethod(sad face);
+❌		#endif
+❌	};
+```
 
 ## Attributes
 
@@ -66,14 +106,14 @@ struct Component : public BaseComponent {
 
 #### TODO: Namespaces
 
-> **NOTE**: Due to the limitations of the code parser, following an `RClass` annotation, until the next type annotation or the end of the file, every `Field` and `Method` annotation will be treated as belonging to this class.
+> ⚠️ Due to the limitations of the code parser, following an `RClass` annotation, until the next type annotation or the end of the file, every `Field` and `Method` annotation will be treated as belonging to this class.
 > ```c++
-> RClass();
-> struct SomeClass { 
->    ...
-> };
-> RField();
-> int NonField = 5; /// < will be treated as belonging to SomeClass, which will cause errors
+> ❌	RClass();
+> ❌	struct SomeClass { 
+> ❌	   ...
+> ❌	};
+> ❌	RField();
+> ❌	int NonField = 5; /// < will be treated as belonging to SomeClass, which will cause errors
 > ```
 
 See [[Classes]] for information on the requirements for reflected classes.
@@ -82,7 +122,7 @@ See [[Classes]] for information on the requirements for reflected classes.
 
 This a special annotation. It does not follow any of the rules specified above; instead, it needs to be placed in the body of a `RClass();`-annotated type, and nowhere else.
 
-Place it as close to the beginning of the body as possible. **The declarations after this annotation will be `public:` by default, so follow it with your prefered access specifier if you want to change that!**
+Place it as close to the beginning of the body as possible. ⚠️ **The declarations after this annotation will be `public:` by default, so follow it with your prefered access specifier if you want to change that!** ⚠️
 
 This macro will introduce reflection-related types and methods into your class.
 
@@ -112,8 +152,8 @@ int SomeField = 5;
 Used to annotate methods (member functions). 
 
 **Cannot** be used on:
-* constructors or destructors
-* operators (for now)
+* ❌ constructors or destructors
+* ❌ operators **(for now)**
 
 Static, virtual and inline methods are supported, as are trailing return types.
 
@@ -124,7 +164,11 @@ RMethod();
 static auto StaticFunc(string q, int a = 5) -> std::vector<int>;
 ```
 
-> **NOTE**: Deduced (`auto`) return types presently not supported.
+> ⚠️ Deduced (`auto`) return types presently not supported.
+> ```c++
+> ❌	RMethod();
+> ❌	auto ThisWillCauseAnError() {
+> ```
 
 ### `REnum();`
 

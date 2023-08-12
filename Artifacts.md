@@ -40,7 +40,7 @@ The first argument to `ReflectClass/ReflectEnum` is the local name of the type, 
 ### `Includes.reflect.h`
 This file contains `#include "..."` directives for each annotated file. Including this file ensures that the declarations of all annotated entities are available.
 
-> **NOTE**: This includes ALL annotated files, so it's not recommended to annotate `.cpp` files.
+> ⚠️ This includes ALL annotated files, so it's not recommended to annotate `.cpp` files.
 
 ### `Reflector.h`
 
@@ -64,4 +64,4 @@ It will be included with any `.mirror` files if GC is enabled. You can also incl
 
 If you request [[documentation generation|Documentation Geneneration]], a directory with `.html` files will be generated. Right now, the `Types.html` file will contain a list of all the reflected types, linking to subpages documenting each entity.
 
-> **NOTE**: Ideally, identical documentation could also be generated based on the contents of `ReflectDatabase.json`, but parity is not guaranteed at this point.
+> ⚠️ Ideally, identical documentation could also be generated based on the contents of `ReflectDatabase.json`, but parity is not guaranteed at this point.
