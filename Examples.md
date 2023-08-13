@@ -1,3 +1,53 @@
+# JSON Serialization
+
+<table>
+<thead>
+<tr><td> Running... </td> <td> Outputs... </td></tr>
+</thead>
+<tbody>
+<tr>
+<td>
+
+```c++
+	#include "example.h.mirror"
+
+	RClass();
+	struct SimpleStruct {
+		RBody();
+
+		RField();
+		string Name;
+
+		RField();
+		int Age;
+
+		RField();
+		string Address;
+	};
+
+	void example() {
+		json j = SimpleStruct { "Joe", 15, "Joe Street" };
+		cout << j.dump();
+	}
+
+```
+
+</td>
+
+<td style="vertical-align: top">
+
+```json
+{
+	"Name": "Joe",
+	"Age": 15,
+	"Address": "Joe Street"
+}
+```
+</td>
+</tr>
+</tbody>
+</table>
+
 <!--
 
 # This example was very outdated, removed it for now. Have some test code instead.

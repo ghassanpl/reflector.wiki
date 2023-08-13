@@ -15,7 +15,7 @@
 
 Reflector is a tool that preprocesses the source code (primarily headers) of your C++ project, and generates reflection information and helpers for it. It should be ran as the first step of your build process.
 
-The program will scan the files you specify (see [[Options|Options]]) for special macro annotations (by default in the form of `RClass();`, etc.) that precede the entitites you want reflected. E.g.:
+The program will scan the files you specify (see [[Options|Options]]) for special [[macro annotations|Annotations]] (by default in the form of `RClass();`, etc.) that precede the entitites you want reflected. E.g.:
 
 ```c++
 RClass();
