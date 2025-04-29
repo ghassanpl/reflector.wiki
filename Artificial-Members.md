@@ -81,7 +81,7 @@ For [[Flag|Attributes#flags]] fields:
 
 ```c++
 bool Is[Flag]() const;
-bool IsNot[Flag]() const; /// if FlagNotes = true
+bool IsNot[Flag]() const; /// if FlagNots = true
 bool Is[Flag.Opposite]() const; 
 void Set[Flag]();
 void Set[Flag](bool to_value);
