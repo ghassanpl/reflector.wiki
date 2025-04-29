@@ -2,7 +2,7 @@
 
 ## Complex types
 ## No template reflection
-## Commenting out annotated code using /* */ and #if
+## Commenting out annotated code using #if
 
 # Types
 ## Namespaces
