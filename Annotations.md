@@ -63,20 +63,20 @@ This goes the same for access specifiers (`public:`, etc.). Put them on their ow
 ❌	decl; public: blah; /// DO NOT DO THIS
 ```
 
-This also means that parts of the code disabled with `/* */` comments or `#if/#endif` blocks will not be treated as disabled, **and will still be scanned for annotations!**
-If you want to disable annotations, use `//` comments.
+This also means that parts of the code disabled with `#if/#endif` blocks will not be treated as disabled, **and will still be scanned for annotations!**
+If you want to disable annotations, use comments.
 
 ```c++
 ❌	RClass();
 ❌	struct SomeClass {
-❌		/*
+❌		#if 0
 ❌		RField();
 ❌		int ThisFieldWillStillBeReflected = ohno;
-❌		*/
-❌		#if 0
-❌		RMethod();
-❌		void AndSoWillThisMethod(sad face);
 ❌		#endif
+❌		/*
+❌		RMethod();
+❌		void ThisMethodWontBe(yay);
+❌		*/
 ❌	};
 ```
 
